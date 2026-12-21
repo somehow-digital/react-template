@@ -9,7 +9,6 @@
 	"scripts": {
 		"dev": "vp dev",
 		"build": "vp build",
-		"preview": "vp preview",
 		"prepare": "concurrently --group --prefix-colors 'auto' 'pnpm:prepare:*'",
 		"prepare:hooks": "vp config --no-agent",
 		"lint": "concurrently --group --prefix-colors 'auto' 'pnpm:lint:*'",
